@@ -1,0 +1,12 @@
+{
+  "run_id": "smoke_seed0_cpu",
+  "config_name": "smoke",
+  "seed": 0,
+  "device": "cpu",
+  "total_timesteps": 5000,
+  "wallclock_sec": 4.1,
+  "steps_per_sec": 1219.59,
+  "final_eval_success_rate": 0.0,
+  "final_eval_mean_return": -0.20714692384021874,
+  "git_sha": null
+}

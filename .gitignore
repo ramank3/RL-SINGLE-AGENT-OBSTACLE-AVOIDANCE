@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+models/
+expert_data/
+
+# scratch_ppo: keep small artifacts (config/eval/summary/PNG) committed,
+# but exclude the bulk that is recomputable from seed + config.
+scratch_ppo/runs/*/tb/
+scratch_ppo/runs/*/checkpoints/
+scratch_ppo/runs/*/final_model.zip
+scratch_ppo/runs/*/vec_normalize.pkl
+scratch_ppo/runs/*/eval_log/
+scratch_ppo/runs/*.launch.log

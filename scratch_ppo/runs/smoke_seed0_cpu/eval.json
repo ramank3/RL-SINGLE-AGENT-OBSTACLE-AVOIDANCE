@@ -1,0 +1,40 @@
+{
+  "n_episodes": 10,
+  "seed_base": 100000,
+  "checkpoint": "best_model.zip",
+  "success_rate": 0.0,
+  "collision_rate": 0.0,
+  "timeout_rate": 1.0,
+  "mean_episode_length": 200.0,
+  "std_episode_length": 0.0,
+  "mean_total_reward": -1.9621731281280528,
+  "std_total_reward": 0.050358877542673854,
+  "mean_path_length_m": 0.08496348501648754,
+  "mean_min_clearance_m": 0.401957368850708,
+  "per_goal": {
+    "(5.5, 5.5)": {
+      "n": 1,
+      "success": 0,
+      "collision": 0,
+      "timeout": 1
+    },
+    "(5.5, 0.5)": {
+      "n": 4,
+      "success": 0,
+      "collision": 0,
+      "timeout": 4
+    },
+    "(0.5, 5.5)": {
+      "n": 4,
+      "success": 0,
+      "collision": 0,
+      "timeout": 4
+    },
+    "(3.0, 5.5)": {
+      "n": 1,
+      "success": 0,
+      "collision": 0,
+      "timeout": 1
+    }
+  }
+}
